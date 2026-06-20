@@ -12,8 +12,8 @@ X11.
 - `alsa-utils` (provides `amixer`)
 - the `libinput` command-line utility
   - Debian/Ubuntu: `libinput-tools`
-  - Fedora: `libinput-utils`
-  - Arch: `libinput`
+  - Fedora: `libinput`
+  - Arch: `libinput-tools`
 - Membership in the `input` group
 
 ## Install
